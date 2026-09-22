@@ -80,3 +80,6 @@ retention offers before they cancel entirely.
 ├── images/                  # Query result screenshots (optional)
 └── README.md
 ```
+## Author
+
+Tasneem — Computer Science student, self-studying Data Science & AI.
