@@ -82,4 +82,6 @@ retention offers before they cancel entirely.
 ```
 ## Author
 
-Tasneem — Computer Science student, self-studying Data Science & AI.
+**Tasneem** — Computer Science student, self-studying Data Science & AI.
+[GitHub: tjin9](https://github.com/tjin9)
+
